@@ -34,6 +34,8 @@ app.use(async (req, res, next) => {
   }
 });
 
+app.get("/", (req, res) => res.json({ status: "ok", message: "E-Vote Pakistan API running" }));
+
 app.get("/api/health", (req, res) => res.json({ status: "ok", message: "E-Vote Pakistan API running" }));
 
 app.use("/api/auth", authRoutes);
